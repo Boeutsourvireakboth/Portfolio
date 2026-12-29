@@ -1,0 +1,115 @@
+﻿/* Site-wide type scale. Plus Jakarta Sans is for reading; Space Grotesk is for display. */
+body { font-size: 16px; line-height: 1.7; }
+button, input, textarea { font-size: inherit; }
+.brand-name { font-size: 14px; }
+.brand-name small, .sidebar-caption, .breadcrumbs, .topbar-role, .view-topline,
+.portrait-caption, .portrait-index, .about-location span, .record-number,
+.project-meta, .filter-caption, .filter-button small, .cpp-group-heading span,
+.experience-footnote, .asset-status, .detail-header .overline,
+.detail-technology > span, .app-footer { font-size: 11px; }
+.sidebar-caption { letter-spacing: .12em; }
+.app-nav-link { min-height: 44px; font-size: 14px; }
+.app-nav-link small { font-size: 11px; }
+.sidebar-foot, .sidebar-bottom a { font-size: 12px; }
+.theme-toggle { min-height: 38px; font-size: 13px; }
+.overline { font-size: 11px; letter-spacing: .1em; }
+.overview-copy h1 { font-size: clamp(52px, 6.1vw, 82px); }
+.hero-role { font-size: 17px; }
+.hero-description { font-size: 16px; line-height: 1.8; }
+.hero-cta .primary-button, .quiet-link { font-size: 13px; }
+.portrait-caption { font-size: 11px; }
+.portrait-placeholder small, .about-profile small { font-size: 11px; }
+.intro-note > p:not(.overline) { font-size: 19px; line-height: 1.65; }
+.featured-teaser { grid-template-columns: 98px 1fr auto; padding: 16px 0; }
+.teaser-art { height: 72px; }
+.featured-teaser h3 { font-size: 15px; }
+.featured-teaser p { font-size: 12px; }
+.inline-arrow { font-size: 13px; }
+.view-heading h1 { font-size: clamp(48px, 5.8vw, 74px); }
+.view-deck { font-size: 16px; line-height: 1.8; }
+.about-lead p:first-child { font-size: clamp(21px, 2vw, 26px); }
+.about-lead p { font-size: 16px; line-height: 1.8; }
+.about-side ul, .education-note { font-size: 14px; }
+.about-location b { font-size: 14px; }
+.learning-strip h2 { font-size: 21px; }
+.learning-items span { font-size: 13px; }
+.skill-row { min-height: 92px; }
+.skill-title { font-size: 17px; }
+.skill-detail { font-size: 14px; }
+.skill-index, .skill-symbol { font-size: 12px; }
+.project-filters { padding: 15px 0; }
+.filter-button { min-height: 38px; font-size: 13px; }
+.project-showcase { gap: 22px; }
+.project-card h3 { font-size: 21px; }
+.project-card.is-featured h3 { font-size: clamp(22px, 2.2vw, 28px); }
+.project-card-body > p { font-size: 15px; line-height: 1.75; }
+.project-meta, .tech-list span { font-size: 11px; }
+.tech-list span { padding: 5px 8px; }
+.project-links a { font-size: 13px; }
+.cpp-group-heading h2 { font-size: 19px; }
+.cpp-group-heading span { font-size: 11px; }
+.cpp-group .project-card h3 { font-size: 18px; }
+.cpp-group .project-card-body > p { font-size: 14px; }
+.experience-intro p { font-size: 15px; line-height: 1.8; }
+.support-item h2 { font-size: 17px; }
+.support-item ul { font-size: 14px; line-height: 1.8; }
+.experience-footnote { font-size: 12px; }
+.certificate-copy .overline { font-size: 11px; }
+.certificate-copy h2 { font-size: clamp(27px, 3vw, 36px); }
+.certificate-copy > p:not(.overline), .certificate-issuer, .certificate-holder { font-size: 14px; }
+.asset-status { font-size: 12px; }
+.asset-status code { font-size: 11px; }
+.contact-destination { font-size: 14px; }
+.contact-detail-note { font-size: 13px; }
+.contact-form label { font-size: 13px; }
+.contact-form input, .contact-form textarea { font-size: 15px; padding: 12px 13px; }
+.contact-form .primary-button { font-size: 13px; }
+.field-error, .form-note { font-size: 12px; }
+.detail-header .overline { font-size: 11px; }
+.detail-hero h1 { font-size: clamp(42px, 5.4vw, 68px); }
+.detail-summary { font-size: 16px; line-height: 1.8; }
+.detail-actions .primary-button, .detail-actions .secondary-button,
+.detail-availability { min-height: 40px; font-size: 12px; }
+.detail-technology > span, .detail-technology b { font-size: 11px; }
+.detail-section h2, .detail-gallery h2 { font-size: 25px; }
+.detail-section p:not(.overline), .detail-section ul { font-size: 14px; line-height: 1.8; }
+.detail-image-button span, .detail-preview, .detail-preview small, .preview-grid a { font-size: 12px; }
+.screenshot-title { font-size: 20px; }
+.screenshot-description { font-size: 14px; }
+
+@media (max-width: 760px) {
+  .overview-copy h1 { font-size: clamp(48px, 8vw, 66px); }
+  .view-heading h1 { font-size: clamp(44px, 7vw, 62px); }
+  .project-card h3 { font-size: 20px; }
+  .project-card.is-featured h3 { font-size: 24px; }
+}
+
+@media (max-width: 560px) {
+  body { font-size: 15px; }
+  .app-nav-link { font-size: 14px; }
+  .topbar-actions .theme-toggle { font-size: 12px; }
+  .app-footer, .view-topline, .project-meta, .filter-button,
+  .experience-footnote, .record-number, .portrait-caption { font-size: 11px; }
+  .overview-copy h1 { font-size: clamp(40px, 11vw, 54px); }
+  .hero-description, .about-lead p, .view-deck { font-size: 14px; }
+  .hero-role { font-size: 15px; }
+  .view-heading h1 { font-size: clamp(40px, 10vw, 52px); }
+  .about-lead p:first-child { font-size: 21px; }
+  .about-side li, .support-item ul, .experience-intro p { font-size: 13px; }
+  .intro-note > p:not(.overline) { font-size: 17px; }
+  .skill-title { font-size: 15px; }
+  .skill-detail { font-size: 12px; }
+  .project-card h3, .project-card.is-featured h3 { font-size: 20px; }
+  .project-card-body > p { font-size: 14px; }
+  .project-links a { font-size: 12px; }
+  .support-item h2 { font-size: 16px; }
+  .certificate-copy h2 { font-size: 25px; }
+  .certificate-copy > p:not(.overline) { font-size: 13px; }
+  .contact-destination { font-size: 13px; }
+  .detail-hero h1 { font-size: clamp(40px, 11vw, 54px); }
+  .detail-summary { font-size: 15px; }
+  .detail-section h2, .detail-gallery h2 { font-size: 22px; }
+  .detail-section p:not(.overline), .detail-section ul { font-size: 14px; }
+  .project-art:has(.project-image-button) { height: 205px; }
+  .project-card.is-featured .project-art:has(.project-image-button) { min-height: 205px; }
+}

@@ -1,0 +1,153 @@
+/* Shared response for pointer, keyboard, and pressed interaction states. */
+.primary-button,
+.secondary-button,
+.theme-toggle,
+.filter-button,
+.mobile-menu,
+.project-links a,
+.app-nav-link,
+.sidebar-bottom a,
+.app-brand,
+.featured-teaser,
+.contact-destination,
+.quiet-link,
+.inline-arrow,
+.lightbox-close,
+.certificate-preview-switch button {
+  transition:
+    color .2s ease,
+    background-color .2s ease,
+    border-color .2s ease,
+    box-shadow .2s ease,
+    transform .2s ease,
+    opacity .2s ease;
+}
+
+.primary-button:hover,
+.secondary-button:hover,
+.theme-toggle:hover,
+.filter-button:hover,
+.mobile-menu:hover,
+.lightbox-close:hover,
+.certificate-preview-switch button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 18px color-mix(in srgb, var(--text-primary) 12%, transparent);
+}
+
+.primary-button:hover {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: var(--button-ink);
+  filter: none;
+}
+
+.secondary-button:hover,
+.theme-toggle:hover,
+.filter-button:not(.active):hover,
+.mobile-menu:hover,
+.lightbox-close:hover,
+.certificate-preview-switch button:hover {
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  color: var(--text-link);
+}
+
+.secondary-button:active,
+.primary-button:active,
+.theme-toggle:active,
+.filter-button:active,
+.lightbox-close:active,
+.certificate-preview-switch button:active {
+  transform: translateY(0) scale(.98);
+  box-shadow: none;
+}
+
+.project-links a:hover,
+.sidebar-bottom a:hover,
+.detail-back:hover,
+.quiet-link:hover,
+.inline-arrow:hover,
+.contact-destination:hover,
+.app-brand:hover {
+  color: var(--text-link);
+}
+
+.project-links a:hover,
+.quiet-link:hover,
+.inline-arrow:hover {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--text-link) 55%, transparent);
+  text-underline-offset: 4px;
+}
+
+.featured-teaser:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent-wash) 48%, transparent);
+}
+
+.featured-teaser:hover .teaser-link {
+  color: var(--text-link);
+  transform: translateX(3px);
+}
+
+.learning-items span,
+.tech-list span {
+  transition: color .2s ease, background-color .2s ease, border-color .2s ease, transform .2s ease;
+}
+
+.learning-items span:hover,
+.tech-list span:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent);
+  background: var(--accent-wash);
+  color: var(--text-link);
+}
+
+.project-image-button:focus-visible,
+.detail-image-button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.project-image-button:hover img,
+.detail-image-button:hover img {
+  transform: scale(1.015);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :where(
+    .primary-button,
+    .secondary-button,
+    .theme-toggle,
+    .filter-button,
+    .mobile-menu,
+    .project-links a,
+    .app-nav-link,
+    .sidebar-bottom a,
+    .featured-teaser,
+    .contact-destination,
+    .quiet-link,
+    .inline-arrow,
+    .lightbox-close,
+    .certificate-preview-switch button,
+    .learning-items span,
+    .tech-list span
+  ) {
+    transition: none;
+  }
+
+  .primary-button:hover,
+  .secondary-button:hover,
+  .theme-toggle:hover,
+  .filter-button:hover,
+  .mobile-menu:hover,
+  .lightbox-close:hover,
+  .certificate-preview-switch button:hover,
+  .learning-items span:hover,
+  .tech-list span:hover,
+  .project-image-button:hover img,
+  .detail-image-button:hover img {
+    transform: none;
+    box-shadow: none;
+  }
+}

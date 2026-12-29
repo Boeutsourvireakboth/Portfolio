@@ -1,0 +1,31 @@
+/* Semantic aliases keep components readable while preserving the existing theme switcher. */
+:root {
+  --bg-primary: var(--page);
+  --bg-sidebar: var(--sidebar);
+  --bg-surface: var(--surface);
+  --bg-surface-raised: var(--surface-raised);
+  --text-primary: var(--ink);
+  --text-secondary: var(--secondary);
+  --text-muted: var(--quiet);
+  --text-link: var(--accent-ink);
+  --border-color: var(--rule);
+  --field-placeholder: var(--quiet);
+  --sans: "Plus Jakarta Sans", sans-serif;
+  --display: "Space Grotesk", sans-serif;
+  --mono: "DM Mono", monospace;
+}
+
+html[data-theme="light"] {
+  --bg-primary: var(--page);
+  --bg-sidebar: var(--sidebar);
+  --bg-surface: var(--surface);
+  --bg-surface-raised: var(--surface-raised);
+  --text-primary: var(--ink);
+  --text-secondary: var(--secondary);
+  --text-muted: var(--quiet);
+  --text-link: var(--accent-ink);
+  --border-color: var(--rule);
+  --field-placeholder: var(--quiet);
+}
+
+::placeholder { color: var(--field-placeholder); opacity: 1; }
