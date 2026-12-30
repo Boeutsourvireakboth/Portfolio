@@ -10,9 +10,9 @@
   --text-link: var(--accent-ink);
   --border-color: var(--rule);
   --field-placeholder: var(--quiet);
-  --sans: "Plus Jakarta Sans", sans-serif;
-  --display: "Space Grotesk", sans-serif;
-  --mono: "DM Mono", monospace;
+  --sans: "Inter", sans-serif;
+  --display: "Manrope", sans-serif;
+  --mono: "Inter", sans-serif;
 }
 
 html[data-theme="light"] {

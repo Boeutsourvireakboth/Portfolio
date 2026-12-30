@@ -1,4 +1,4 @@
-﻿/* Site-wide type scale. Plus Jakarta Sans is for reading; Space Grotesk is for display. */
+﻿/* Shared component type scale. Final responsive tokens live in typography-system.css. */
 body { font-size: 16px; line-height: 1.7; }
 button, input, textarea { font-size: inherit; }
 .brand-name { font-size: 14px; }
