@@ -181,3 +181,27 @@ body { font-size: 16px; line-height: 1.65; }
   .detail-section h2, .detail-gallery h2 { font-size: 21px; }
   .detail-section p:not(.overline), .detail-section ul { font-size: 14px; }
 }
+
+/* Make the shared header and footer easier to read on the white theme. */
+.breadcrumbs {
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.breadcrumbs .crumb-muted {
+  color: var(--text-secondary);
+}
+
+.topbar-role {
+  color: var(--text-primary);
+  font-size: 12px;
+}
+
+.app-footer,
+.app-footer > span:first-child,
+.footer-contact a,
+.footer-home {
+  color: var(--text-primary);
+  font-size: 13px;
+}
